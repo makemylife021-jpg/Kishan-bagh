@@ -69,6 +69,33 @@ Each reel is one JSON file in `content/queue/` (files are posted in name order, 
 - `scenes[].text` – spoken line, also shown as captions.
 - `scenes[].keywords` – what stock footage to search on Pexels for that scene.
 
+## 🔍 Reverse engineer any post
+
+Kisi bhi viral reel ya post ka structure samjho aur usi format mein **apni original reel** banao.
+
+1. **Post share karo** – reel ka link, screenshot, ya caption + spoken text Claude ko do.
+2. **Breakdown maango** – *"Reverse engineer this reel: hook, structure, pacing, caption style, hashtags"*.
+   Claude yeh nikalega:
+   - **Hook** – pehle 1–3 second mein kya bola/dikhaya jo scroll rukwata hai
+   - **Structure** – scenes ka order (problem → tips → result → CTA)
+   - **Pacing** – kitne scenes, har scene kitna lamba
+   - **Caption & hashtags** – kis type ke words aur tags use hue
+   - **CTA** – end mein follow/comment/share kaise maanga
+3. **Apni script banwao** – *"Isi format mein mere topic `<topic>` par 3 reels banao, Hindi voice mein"*.
+   Claude naye words aur apne topic ke saath JSON scripts `content/queue/` mein save kar dega.
+4. **Autopilot** baaki kaam karega – render + daily post.
+
+> ⚠️ Sirf **format aur structure** copy karo, kisi ka content, voice-over, video clips ya caption word-for-word nahi.
+> Har reel aapke apne words mein honi chahiye.
+
+**Example prompt:**
+
+```
+Reverse engineer this reel: <link or pasted caption/transcript>
+Then write 5 reels in the same structure about "restaurant marketing tips",
+voice hi-IN-MadhurNeural, and save them to content/queue/.
+```
+
 ## One-time setup
 
 1. Make your Instagram a **Business or Creator** account and link it to a Facebook Page.
